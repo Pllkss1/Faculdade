@@ -1,0 +1,12 @@
+body {
+    background: #f8f9fa;
+    font-family: system-ui;
+}
+
+.content-wrapper {
+    transition: .2s;
+}
+
+.content-wrapper:hover {
+    transform: translateY(-4px);
+}

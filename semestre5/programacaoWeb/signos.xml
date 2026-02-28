@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+   <signos>
+      <signo>
+	 <dataInicio>21/03</dataInicio>
+	 <dataFim>20/04</dataFim>
+	 <signoNome>Áries</signoNome>
+	 <descricao>Associado ao começo do ciclo zodiacal, simboliza ação e energia primária. Pessoas ligadas a Áries tendem a buscar liderança, enfrentar desafios diretamente e agir rapidamente. Podem apresentar impaciência e tendência a decisões impulsivas.</descricao>
+      </signo>
+
+      <signo>
+	 <dataInicio>21/04</dataInicio>
+	 <dataFim>20/05</dataFim>
+	 <signoNome>Touro</signoNome>
+	 <descricao>Representa consolidação e segurança. Está ligado à busca por conforto, estabilidade financeira e prazer sensorial. Costuma indicar constância e resistência, mas também possível teimosia e apego excessivo.</descricao>
+      </signo>
+
+      <signo>
+	 <dataInicio>21/05</dataInicio>
+	 <dataFim> 20/06</dataFim>
+	 <signoNome>Gêmeos</signoNome>
+	 <descricao>Relaciona-se ao intelecto, linguagem e troca de informações. Sugere interesse por múltiplos assuntos, rapidez mental e sociabilidade. Pode indicar dispersão, superficialidade ou dificuldade em manter foco prolongado.</descricao>
+      </signo>
+
+      <signo>
+	 <dataInicio>21/06</dataInicio>
+	 <dataFim>22/07</dataFim>
+	 <signoNome>Câncer</signoNome>
+	 <descricao>Associado ao cuidado, família e mundo emocional. Indica forte ligação com o passado e com relações afetivas. Pode manifestar empatia e proteção, mas também variações de humor e tendência ao recolhimento.</descricao>
+      </signo>
+
+      <signo>
+	 <dataInicio>23/07</dataInicio>
+	 <dataFim>22/08</dataFim>
+	 <signoNome>Leão</signoNome>
+	 <descricao>Simboliza identidade, brilho pessoal e autoexpressão. Está ligado à busca por reconhecimento e protagonismo. Pode indicar generosidade e confiança, mas também vaidade ou necessidade excessiva de aprovação.</descricao>
+      </signo>
+
+      <signo>
+	 <dataInicio>23/08</dataInicio>
+	 <dataFim>22/09</dataFim>
+	 <signoNome>Virgem</signoNome>
+	 <descricao>Relaciona-se à atenção aos detalhes e ao aperfeiçoamento. Sugere pensamento crítico, método e foco em eficiência. Pode indicar praticidade e senso de utilidade, mas também perfeccionismo ou autocrítica elevada.</descricao>
+      </signo>
+
+      <signo>
+	 <dataInicio>23/09</dataInicio>
+	 <dataFim>22/10</dataFim>
+	 <signoNome>Libra</signoNome>
+	 <descricao>Associado às relações, justiça e harmonia social. Indica busca por consenso, apreciação do belo e cooperação. Pode sugerir indecisão ou tendência a evitar conflitos.</descricao>
+      </signo>
+
+      <signo>
+	 <dataInicio>23/10</dataInicio>
+	 <dataFim>21/11</dataFim>
+	 <signoNome>Escorpião</signoNome>
+	 <descricao>Simboliza processos de mudança, poder emocional e investigação do oculto. Sugere determinação e profundidade psicológica. Pode indicar reserva, ciúme ou tendência a extremos emocionais.</descricao>
+      </signo>
+
+      <signo>
+	 <dataInicio>22/11</dataInicio>
+	 <dataFim>21/12</dataFim>
+	 <signoNome>Sagitário</signoNome>
+	 <descricao>Relaciona-se ao conhecimento amplo, viagens e busca por significado. Indica entusiasmo, franqueza e interesse por ideias abstratas. Pode manifestar impulsividade verbal ou dificuldade com limites.</descricao>
+      </signo>
+
+      <signo>
+	 <dataInicio>22/12</dataInicio>
+	 <dataFim>19/01</dataFim>
+	 <signoNome>Capricórnio</signoNome>
+	 <descricao>Associado a metas de longo prazo, autoridade e organização social. Sugere persistência, pragmatismo e foco em resultados concretos. Pode indicar rigidez, cautela excessiva ou formalidade emocional.</descricao>
+      </signo>
+
+      <signo>
+	 <dataInicio>20/01</dataInicio>
+	 <dataFim>18/02</dataFim>
+	 <signoNome>Aquário</signoNome>
+	 <descricao>Relaciona-se a ideias progressistas, tecnologia e mudanças sociais. Indica pensamento não convencional e valorização da liberdade. Pode sugerir distanciamento emocional ou comportamento imprevisível.</descricao>
+      </signo>
+
+      <signo>
+	 <dataInicio>19/02</dataInicio>
+	 <dataFim>20/03</dataFim>
+	 <signoNome>Peixes</signoNome>
+	 <descricao>Simboliza dissolução de limites, intuição e mundo simbólico. Indica compaixão e criatividade, com forte vida interior. Pode manifestar idealização excessiva, escapismo ou dificuldade com realidade prática.</descricao>
+      </signo>
+
+	  </signos>
+	  
