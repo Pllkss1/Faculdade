@@ -1,7 +1,3 @@
-pkg load fuzzy-logic-toolkit
-clear
-clc
-
 fis = build_system();
 
 while true

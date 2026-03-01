@@ -2,8 +2,9 @@ function surface_plot(fis, comida, servico)
 
 gorjeta = evalfis([comida servico], fis);
 
-figure(1)       % figura 1 = superfície
-gensurf(fis)
+close all          % limpa qualquer figura anterior
+
+gensurf(fis)       % deixa ele criar a figura sozinho
 hold on
 
 plot3(comida, servico, gorjeta, ...

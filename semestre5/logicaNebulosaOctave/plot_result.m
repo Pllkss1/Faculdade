@@ -3,55 +3,45 @@ function plot_result(fis, comida, servico)
 gorjeta = evalfis([comida servico], fis);
 
 figure(2)
+clf
 
 %% =========================
-% 1) COMIDA
+% COMIDA
 %% =========================
 subplot(3,1,1)
-plotmf(fis,'input',1)
+
+x = 0:0.1:10;
+
+mf1 = trapmf(x, [-1 0 2 4]);
+mf2 = trapmf(x, [2 4 6 8]);
+mf3 = trapmf(x, [6 8 10 11]);
+
+plot(x, mf1, x, mf2, x, mf3)
 hold on
-
-line([comida comida],[0 1], ...
-    'Color','r','LineWidth',2)
-
+line([comida comida],[0 1],'Color','r','LineWidth',2)
 title(['Comida = ' num2str(comida)])
-xlabel('Nota')
 ylabel('Pertinencia')
-
 hold off
 
 
 %% =========================
-% 2) SERVICO
+% SERVICO
 %% =========================
 subplot(3,1,2)
-plotmf(fis,'input',2)
+
+plot(x, mf1, x, mf2, x, mf3)
 hold on
-
-line([servico servico],[0 1], ...
-    'Color','r','LineWidth',2)
-
+line([servico servico],[0 1],'Color','r','LineWidth',2)
 title(['Servico = ' num2str(servico)])
-xlabel('Nota')
 ylabel('Pertinencia')
-
 hold off
 
 
 %% =========================
-% 3) GORJETA (SAIDA)
+% GORJETA
 %% =========================
 subplot(3,1,3)
-plotmf(fis,'output',1)
-hold on
 
-line([gorjeta gorjeta],[0 1], ...
-    'Color','r','LineWidth',2)
+z = 0:0.1:20;
 
-title(['Gorjeta = ' num2str(gorjeta,'%.2f') ' %'])
-xlabel('Percentual')
-ylabel('Pertinencia')
 
-hold off
-
-end
