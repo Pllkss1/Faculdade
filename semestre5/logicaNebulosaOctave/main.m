@@ -18,5 +18,5 @@ fprintf('\nGorjeta procedural: %.2f %%\n', g_proc);
 fprintf('Gorjeta fuzzy: %.2f %%\n', g_fuzzy);
 
 % gráfico dependente do input
+surface_procedural()
 surface_plot(fis, comida, servico)
-plot_result(fis, comida, servico)
