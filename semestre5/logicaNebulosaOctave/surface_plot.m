@@ -2,19 +2,21 @@ function surface_plot(fis, comida, servico)
 
 gorjeta = evalfis([comida servico], fis);
 
-close all          % limpa qualquer figura anterior
+close all
 
-gensurf(fis)       % deixa ele criar a figura sozinho
-hold on
+gensurf(fis)
 
-plot3(comida, servico, gorjeta, ...
-      'r.', 'MarkerSize', 40)
+ax = gca;        % pega o eixo atual criado pelo gensurf
+hold(ax, 'on')
+
+plot3(ax, comida, servico, gorjeta, ...
+      'ro', 'MarkerSize', 8, 'MarkerFaceColor','r')
 
 title('Superficie Fuzzy - Gorjeta')
 xlabel('Comida')
 ylabel('Servico')
 zlabel('Gorjeta (%)')
 
-hold off
+hold(ax, 'off')
 
 end
