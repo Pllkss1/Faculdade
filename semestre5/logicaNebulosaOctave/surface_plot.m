@@ -2,8 +2,6 @@ function surface_plot(fis, comida, servico)
 
 gorjeta = evalfis([comida servico], fis);
 
-close all
-
 gensurf(fis)
 
 ax = gca;        % pega o eixo atual criado pelo gensurf
