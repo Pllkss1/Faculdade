@@ -4,17 +4,7 @@ function surface_procedural()
 
 media = (x + y)/2;
 
-z = zeros(size(media));
-
-for i = 1:numel(media)
-    if media(i) < 4
-        z(i) = 5;
-    elseif media(i) < 7
-        z(i) = 10;
-    else
-        z(i) = 15;
-    end
-end
+z = 5 + (media/10)*10;   % mapeamento linear
 
 figure
 surf(x,y,z)
