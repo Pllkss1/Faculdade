@@ -1,20 +1,25 @@
-function surface_plot(fis, comida, servico)
+function surface_plot(comida,servico)
 
-gorjeta = evalfis([comida servico], fis);
+[x,y] = meshgrid(0:0.25:10,0:0.25:10);
 
-gensurf(fis)
+z = zeros(size(x));
 
-ax = gca;        % pega o eixo atual criado pelo gensurf
-hold(ax, 'on')
+for i=1:numel(x)
+    z(i) = tip_fuzzy(x(i),y(i));
+end
 
-plot3(ax, comida, servico, gorjeta, ...
-      'ro', 'MarkerSize', 8, 'MarkerFaceColor','r')
+figure
+surf(x,y,z)
+shading interp
+hold on
 
-title('Superficie Fuzzy - Gorjeta')
+g = tip_fuzzy(comida,servico);
+plot3(comida,servico,g,'ro','MarkerSize',8,'MarkerFaceColor','r')
+
+title('Superficie Fuzzy Manual (Mamdani)')
 xlabel('Comida')
 ylabel('Servico')
 zlabel('Gorjeta (%)')
 
-hold(ax, 'off')
-
+hold off
 end
