@@ -9,14 +9,19 @@ for i=1:numel(x)
 end
 
 figure
-surf(x,y,z)
-shading interp
+surf(x,y,z,'EdgeColor','k')
 hold on
 
 g = tip_fuzzy(comida,servico);
 plot3(comida,servico,g,'ro','MarkerSize',8,'MarkerFaceColor','r')
+annotation('textbox',...
+    [0.15 0.02 0.3 0.05],...
+    'String',sprintf('Gorjeta Fuzzy: %.2f %%',g),...
+    'EdgeColor','none',...
+    'FontSize',10,...
+    'FontWeight','bold');
 
-title('Superficie Fuzzy Manual (Mamdani)')
+title('GRÁFICO GORJETA COM LÓGICA NEBULOSA')
 xlabel('Comida')
 ylabel('Servico')
 zlabel('Gorjeta (%)')
