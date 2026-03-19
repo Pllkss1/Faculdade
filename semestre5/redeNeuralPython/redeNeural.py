@@ -8,39 +8,44 @@ def sigmoid(x):
 def sigmoid_derivative(x):
     return x * (1 - x)
 
-# Matriz de entrada (exemplo clássico binário)
+# Entradas
 X = np.array([[0,0,1],
               [0,1,1],
               [1,0,1],
               [1,1,1]])
 
-# Saídas desejadas
+# Saída (AGORA linearmente separável - OR)
 y = np.array([[0],
               [1],
               [1],
               [1]])
 
-# Inicialização dos pesos
+# Seed para reprodutibilidade
 np.random.seed(1)
+
+# Inicialização dos pesos
 weights = np.random.rand(3,1)
 
+# Taxa de aprendizado (NOVO)
+learning_rate = 0.1
+
 # Treinamento
-for i in range(1000000):
-    
-    # Propagação para frente
+for i in range(10000):
+
+    # Forward
     input_layer = X
     outputs = sigmoid(np.dot(input_layer, weights))
-    
-    # Cálculo do erro
-    error = y - outputs
-    
-    # Cálculo do delta
-    adjustments = error * sigmoid_derivative(outputs)
-    
-    # Atualização dos pesos
-    weights += np.dot(input_layer.T, adjustments)
 
-# Resultado final
+    # Erro
+    error = y - outputs
+
+    # Backpropagation
+    adjustments = error * sigmoid_derivative(outputs)
+
+    # Atualização com learning rate
+    weights += learning_rate * np.dot(input_layer.T, adjustments)
+
+# Resultados
 print("Pesos finais:")
 print(weights)
 
